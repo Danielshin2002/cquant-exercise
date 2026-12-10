@@ -206,7 +206,7 @@ def year_label(first, last):
 
 
 def title(figure, text):
-    figure.suptitle(text, fontsize=14, fontweight="semibold", color=INK)
+    figure.suptitle(text, fontsize=14, fontweight="bold", color=INK)
 
 
 def style_axis(ax):
